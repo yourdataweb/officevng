@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://officevng.vilanovailageltru.info/sitemap.xml
